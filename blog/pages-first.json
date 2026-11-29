@@ -728,6 +728,29 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-11-29",
+      "title": "【X日記】2026-11-29 Penplot-Gcoder中央トレースの改修 ― そうじゃない...そうじゃない...",
+      "article_digest": "d603425ace4f30337e54826fcd36740898719a0da21b99d6591f6a0969848cdb",
+      "path": "blog/articles/2026-11-29-diary",
+      "permalink": "/blog/2026/11/29/diary/",
+      "content_sha256": "052e9891eb6ef1fb3abb7031a3bbc364cbf108e98ce53d955b8d3021c814331b",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2126943001280999627",
+        "https://x.com/shuminchuuu/status/2126958557602201659",
+        "https://x.com/shuminchuuu/status/2126976698990440541"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "4304ec933d2990099812.webp",
+          "bytes": 18988,
+          "source_bytes": 19518,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
