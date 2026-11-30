@@ -751,6 +751,35 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-11-30",
+      "title": "【X日記】2026-11-30 AIに任せる範囲と自分の目で確かめる範囲 ― 1行も書けないけどwww",
+      "article_digest": "19174204cd0bd62393051b42430ea488da6276716f45ade903974e8ff6a36a7e",
+      "path": "blog/articles/2026-11-30-diary",
+      "permalink": "/blog/2026/11/30/diary/",
+      "content_sha256": "0b2b7bfc0d58ef2a2002b6bfb913d97bac2a6452af86cf24b273a5931a79a234",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2127015606868459879",
+        "https://x.com/shuminchuuu/status/2127018177171525689",
+        "https://x.com/shuminchuuu/status/2127208520877764861",
+        "https://x.com/shuminchuuu/status/2127240173360754886",
+        "https://x.com/shuminchuuu/status/2127241533695066596",
+        "https://x.com/shuminchuuu/status/2127284105721393397",
+        "https://x.com/shuminchuuu/status/2127343521644597747",
+        "https://x.com/shuminchuuu/status/2127346264337723778",
+        "https://x.com/shuminchuuu/status/2127355807549513755"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "e1125bc97c46dbeaf910.webp",
+          "bytes": 34102,
+          "source_bytes": 35132,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
