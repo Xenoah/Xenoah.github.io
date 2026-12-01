@@ -780,6 +780,33 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-01",
+      "title": "【X日記】2026-12-01 実機で確かめた日 ― 制御電源に逆流してる？",
+      "article_digest": "4b30332ef002ee84f06d2c857a984f5df88488e212406d597100343459cfded6",
+      "path": "blog/articles/2026-12-01-diary",
+      "permalink": "/blog/2026/12/01/diary/",
+      "content_sha256": "70e7e2d11f802994851d63aa97114c46eed5065b84bee535dc5e442b0a5077e1",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2127713833271828716",
+        "https://x.com/shuminchuuu/status/2127602546722377996",
+        "https://x.com/shuminchuuu/status/2127382274052387172",
+        "https://x.com/shuminchuuu/status/2127601528206979431",
+        "https://x.com/shuminchuuu/status/2127708186618851500",
+        "https://x.com/shuminchuuu/status/2127379355802493127",
+        "https://x.com/shuminchuuu/status/2127526065199612413"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "8d309e03c4e04bfbdcfc.webp",
+          "bytes": 27500,
+          "source_bytes": 28202,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
