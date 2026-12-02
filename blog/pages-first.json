@@ -807,6 +807,37 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-02",
+      "title": "【X日記】2026-12-02 測る道具とレジの表示に目が行く日 ― 犬ロボット買うなら今しかない??",
+      "article_digest": "6f6f0562b519450a4408eb491c3c1a8cfd6cda3a212ecaf706f398decd4d2fc6",
+      "path": "blog/articles/2026-12-02-diary",
+      "permalink": "/blog/2026/12/02/diary/",
+      "content_sha256": "f3d4da4de93a5c9700b370bb07fd1aa6ee7a9fbecc6b909a002ab3a4c7f5b230",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2127729052035506391",
+        "https://x.com/shuminchuuu/status/2127773452069371912",
+        "https://x.com/shuminchuuu/status/2127762008124887335",
+        "https://x.com/shuminchuuu/status/2127932707649007771",
+        "https://x.com/shuminchuuu/status/2127969526310650011",
+        "https://x.com/shuminchuuu/status/2128008640292602201",
+        "https://x.com/shuminchuuu/status/2128058951514443851",
+        "https://x.com/shuminchuuu/status/2128065057489924426",
+        "https://x.com/shuminchuuu/status/2128062796428669256",
+        "https://x.com/shuminchuuu/status/2128068533682868575",
+        "https://x.com/shuminchuuu/status/2128077070052073657"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "c58a5c2b00b45d8dcd00.webp",
+          "bytes": 24918,
+          "source_bytes": 25248,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
