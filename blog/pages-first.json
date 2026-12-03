@@ -838,6 +838,37 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-03",
+      "title": "【X日記】2026-12-03 ローカル画像生成デビューと流行語の検証 ― おうちで金属3DPできちゃう時代か",
+      "article_digest": "9b9d43cf10afd770bdd38fd8abc239967aa4808788b7dcc888390d5788ee3fdb",
+      "path": "blog/articles/2026-12-03-diary",
+      "permalink": "/blog/2026/12/03/diary/",
+      "content_sha256": "e0b86d5d78bc88a416f485ac2d3538aa1f9e007050757629351e41ecb66f3612",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2128085415425130619",
+        "https://x.com/shuminchuuu/status/2128294098725703871",
+        "https://x.com/shuminchuuu/status/2128427590159655036",
+        "https://x.com/shuminchuuu/status/2128122573456302496",
+        "https://x.com/shuminchuuu/status/2128136691269632022",
+        "https://x.com/shuminchuuu/status/2128294353127030866",
+        "https://x.com/shuminchuuu/status/2128139827317194885",
+        "https://x.com/shuminchuuu/status/2128295545748009154",
+        "https://x.com/shuminchuuu/status/2128328052296106479",
+        "https://x.com/shuminchuuu/status/2128442130892984802",
+        "https://x.com/shuminchuuu/status/2128442757652062356"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "6f89c1a94fd18f7893c0.webp",
+          "bytes": 25938,
+          "source_bytes": 26476,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
