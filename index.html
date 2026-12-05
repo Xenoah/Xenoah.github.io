@@ -29,35 +29,27 @@ layout: null
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/home.css">
-<link rel="stylesheet" href="/assets/home-orbit.css">
 <script type="module" src="/assets/home-mode.js"></script>
 <script src="/assets/site-navigation.js" defer></script>
 <script src="/assets/project-filter.js" defer></script>
 </head>
-<body class="site-page home-page">
+<body class="site-page">
 {% include site_navigation.html %}
 <main class="site-content" id="main-content" tabindex="-1">
+{% include home_classic.html %}
+</main>
+<template id="orbit-view">
 <section class="home-hero" aria-labelledby="home-title">
   <div class="home-stage">
   <div class="home-poster">
     <canvas class="orbit-canvas" aria-hidden="true"></canvas>
-    <a class="home-mode-switch" href="/?home=classic" hidden>クラシック版へ</a>
-    <span class="home-mode-status" hidden>3Dを利用できないためクラシック版を表示中</span>
-    <div class="poster-sky" aria-hidden="true">
-      <span class="poster-disc"></span>
-      <span class="poster-orbit"></span>
-      <span class="poster-star star-large"></span>
-      <span class="poster-star star-small"></span>
-      <span class="poster-star star-pink"></span>
-    </div>
+    <a class="home-mode-switch" href="/?home=classic">クラシック版へ</a>
     <div class="poster-copy">
       <p class="poster-label">ゼノアの全能庵</p>
       <h1 id="home-title">Xenoah<span class="visually-hidden">のホームページ</span></h1>
       <p class="poster-description">自作ツールとゲーム、<br>3Dモデルの作品集。</p>
       <a class="poster-cta" href="/projects.htm">作品一覧へ <span class="cta-arrow" aria-hidden="true"></span></a>
     </div>
-    <img class="poster-character" src="/file_index/xenoah_stand.webp" width="640" height="960" alt="白衣姿で指をさすゼノア" fetchpriority="high">
     <div class="orbit-instruments">
       <span class="orbit-scroll">↓ スクロールで軌道をたどる</span>
       <div class="orbit-readout" aria-hidden="true"><span class="orbit-meter"></span><span class="orbit-phase">惑星接近</span></div>
@@ -87,8 +79,7 @@ layout: null
   <section class="home-section"><h2>最近更新したもの</h2>{% include recent_projects.html %}<p><a href="/changelog.htm">すべての更新履歴を見る →</a></p></section>
   <section class="home-section home-journal"><h2>最近のブログ</h2><ul>{% include blog_articles.html %}{% for article in all_articles limit:3 %}<li><time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date | date: '%Y/%m/%d' }}</time><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></li>{% endfor %}</ul><a href="/blog/">記事一覧へ →</a></section>
 </div>
-
-</main>
+</template>
 </div>
 </body>
 </html>

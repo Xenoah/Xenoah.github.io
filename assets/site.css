@@ -36,6 +36,8 @@ body.site-page:has(.blog-shell) { line-height:1.7; }
 .home-banner { width:420px; display:block; margin:4px 0 18px; }
 .home-welcome { margin:12px 0; }
 .home-brand { display:flex; align-items:center; gap:16px; }
+.home-brand picture { flex:none; }
+.home-brand picture img { display:block; }
 .home-brand img { width:120px; max-height:180px; object-fit:contain; }
 .home-hero h1 { font-size:26px; line-height:1.4; margin:0 0 12px; }
 .home-hero p { max-width:800px; }
