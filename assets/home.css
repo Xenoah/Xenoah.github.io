@@ -136,3 +136,6 @@
 @media (max-width: 360px) {
   .home-page .poster-character { width: 65%; right: -13%; top: 7%; }
 }
+
+/* Keep the classic poster usable before the optional 3D layer is ready. */
+.orbit-canvas, .orbit-instruments { display: none; }

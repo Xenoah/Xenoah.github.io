@@ -30,6 +30,8 @@ layout: null
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/home-orbit.css">
+<script type="module" src="/assets/home-mode.js"></script>
 <script src="/assets/site-navigation.js" defer></script>
 <script src="/assets/project-filter.js" defer></script>
 </head>
@@ -37,7 +39,11 @@ layout: null
 {% include site_navigation.html %}
 <main class="site-content" id="main-content" tabindex="-1">
 <section class="home-hero" aria-labelledby="home-title">
+  <div class="home-stage">
   <div class="home-poster">
+    <canvas class="orbit-canvas" aria-hidden="true"></canvas>
+    <a class="home-mode-switch" href="/?home=classic" hidden>クラシック版へ</a>
+    <span class="home-mode-status" hidden>3Dを利用できないためクラシック版を表示中</span>
     <div class="poster-sky" aria-hidden="true">
       <span class="poster-disc"></span>
       <span class="poster-orbit"></span>
@@ -52,6 +58,11 @@ layout: null
       <a class="poster-cta" href="/projects.htm">作品一覧へ <span class="cta-arrow" aria-hidden="true"></span></a>
     </div>
     <img class="poster-character" src="/file_index/xenoah_stand.webp" width="640" height="960" alt="白衣姿で指をさすゼノア" fetchpriority="high">
+    <div class="orbit-instruments">
+      <span class="orbit-scroll">↓ スクロールで軌道をたどる</span>
+      <div class="orbit-readout" aria-hidden="true"><span class="orbit-meter"></span><span class="orbit-phase">惑星接近</span></div>
+      <a href="#home-works">作品へスキップ ↓</a>
+    </div>
   </div>
   <nav class="home-actions" aria-label="トップメニュー">
     <a href="/dashboard.htm">［ダッシュボード］</a>
@@ -59,9 +70,10 @@ layout: null
     <a href="/portfolio.htm">［ポートフォリオ］</a>
     <a href="/blog/">［ブログ］</a>
   </nav>
+  </div>
 </section>
 
-<div class="home-columns">
+<div class="home-columns" id="home-works" tabindex="-1">
   <section class="home-section featured"><h2>おすすめのツール・ゲーム</h2>
     {% include featured_projects.html %}
   </section>
