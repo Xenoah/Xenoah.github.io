@@ -8,7 +8,9 @@ const source = fs.readFileSync(path.join(root, 'portfolio.htm'), 'utf8');
 
 test('portfolio leads with self-made 3D models and separates AI-assisted projects', () => {
   const dom = new JSDOM(source), d = dom.window.document;
-  assert.deepEqual([...d.querySelectorAll('main > section')].map(n => n.id), ['handmade', 'archive', 'journeys', 'ai-works']);
+  assert.deepEqual([...d.querySelectorAll('main > section')].map(n => n.id), ['handmade', 'archive', 'journeys', 'ai-works', 'profile']);
+  assert.match(d.querySelector('#profile').textContent, /Xero-Entropy Nexus of Astral Horizons/);
+  assert.ok(d.querySelector('#profile a[href$="1997546904138486069"][target="_blank"]'));
   assert.equal(d.querySelectorAll('#handmade .portfolio-work').length, 3);
   assert.equal(d.querySelectorAll('#ai-works .portfolio-web-list article').length, 3);
   assert.match(d.querySelector('#handmade').textContent, /自分で制作/);

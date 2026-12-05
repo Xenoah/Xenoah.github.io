@@ -39,3 +39,8 @@
   .portfolio-facts > div { grid-template-columns:1fr; gap:2px; }
   .portfolio-index { gap:8px 18px; }
 }
+
+.profile-intro { display:flex; gap:18px; align-items:center; }
+.profile-intro img { display:block; width:90px; }
+.profile-intro > a { flex:none; }
+.profile-links { display:flex; flex-wrap:wrap; gap:6px 16px; margin:12px 0 20px; }
