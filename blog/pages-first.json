@@ -869,7 +869,8 @@
           "height": 419
         }
       ]
-    },{
+    },
+    {
       "date_jst": "2026-12-04",
       "title": "【X日記】2026-12-04 鍋うどんの沸騰を追った日 ― 多分理解した",
       "article_digest": "f6dde5923e2f53f579fdbf3a8a0b2eac49c0f3e5b594b1e45a8e66ddca6c27b5",
@@ -894,6 +895,37 @@
           "file": "f24c3631b1d0c26153f0.webp",
           "bytes": 28904,
           "source_bytes": 29652,
+          "width": 800,
+          "height": 419
+        }
+      ]
+    },
+    {
+      "date_jst": "2026-12-05",
+      "title": "【X日記】2026-12-05 秋葉原を歩いた日 ― なんなら秋葉原に住みたい",
+      "article_digest": "e838204f9a32069376ab15e774248fb7be3922c97de7d9d2799d353d9213f235",
+      "path": "blog/articles/2026-12-05-diary",
+      "permalink": "/blog/2026/12/05/diary/",
+      "content_sha256": "e3bf760dedcea9d06eec624030c9c772c938d0d9cc226e0ee85f69be4df0a7f0",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2128839949978144995",
+        "https://x.com/shuminchuuu/status/2129004412224086298",
+        "https://x.com/shuminchuuu/status/2129013952734695855",
+        "https://x.com/shuminchuuu/status/2129036069408768241",
+        "https://x.com/shuminchuuu/status/2129071336022843554",
+        "https://x.com/shuminchuuu/status/2129085060448124949",
+        "https://x.com/shuminchuuu/status/2129094275317354807",
+        "https://x.com/shuminchuuu/status/2129098772856910205",
+        "https://x.com/shuminchuuu/status/2129106740449075424",
+        "https://x.com/shuminchuuu/status/2129155649938538895",
+        "https://x.com/shuminchuuu/status/2129157724369752433"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "f9493ff006f0ed6c09c6.webp",
+          "bytes": 24956,
+          "source_bytes": 25684,
           "width": 800,
           "height": 419
         }
