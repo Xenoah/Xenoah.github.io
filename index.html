@@ -29,36 +29,52 @@ layout: null
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/home.css">
 <script src="/assets/site-navigation.js" defer></script>
 <script src="/assets/project-filter.js" defer></script>
 </head>
-<body class="site-page">
+<body class="site-page home-page">
 {% include site_navigation.html %}
 <main class="site-content" id="main-content" tabindex="-1">
-<section class="home-hero">
-<img class="home-banner" src="/file_index/xenoah_banner.png" alt="Xenoahロゴ" width="480" height="128" fetchpriority="high">
-<div class="home-brand"><img src="/file_index/xenoah_stand.png" alt="ゼノアのキャラクター" width="90" height="135" decoding="async"><div><h1>Xenoahのホームページ</h1><p>ようこそ！ 自作のツールやゲーム、3Dモデルなどを置いています。<br>どうぞごゆっくり。</p></div></div>
-<div class="home-actions"><a href="/dashboard.htm">［ダッシュボード］</a><a href="/projects.htm">［ツール・ゲーム一覧］</a><a href="/archive_music/">［音楽アーカイブ］</a><a href="/portfolio.htm">［ポートフォリオ］</a><a href="/blog/">［ブログ］</a></div>
+<section class="home-hero" aria-labelledby="home-title">
+  <div class="home-poster">
+    <div class="poster-sky" aria-hidden="true">
+      <span class="poster-disc"></span>
+      <span class="poster-orbit"></span>
+      <span class="poster-star star-large"></span>
+      <span class="poster-star star-small"></span>
+      <span class="poster-star star-pink"></span>
+    </div>
+    <div class="poster-copy">
+      <p class="poster-label">ゼノアの全能庵</p>
+      <h1 id="home-title">Xenoah<span class="visually-hidden">のホームページ</span></h1>
+      <p class="poster-description">自作ツールとゲーム、<br>3Dモデルの作品集。</p>
+      <a class="poster-cta" href="/projects.htm">作品一覧へ <span class="cta-arrow" aria-hidden="true"></span></a>
+    </div>
+    <img class="poster-character" src="/file_index/xenoah_stand.webp" width="640" height="960" alt="白衣姿で指をさすゼノア" fetchpriority="high">
+  </div>
+  <nav class="home-actions" aria-label="トップメニュー">
+    <a href="/dashboard.htm">［ダッシュボード］</a>
+    <a href="/archive_music/">［音楽アーカイブ］</a>
+    <a href="/portfolio.htm">［ポートフォリオ］</a>
+    <a href="/blog/">［ブログ］</a>
+  </nav>
 </section>
 
-<section class="home-section home-about"><h2>よう！ゼノアだ！</h2><p>
-    　よう!俺の名前はゼノアだ!<br>
-    名前の由来はXero-Entropy Nexus of Astral Horizonsだ。<br>
-    それっぽく言うなら[虚律のゼノア]だ。設定だがな。<br><br>
-
-    　最近は3Dプリンターで色々作ったりしてるぜ!<br>
-    他には趣味で電子工作やプログラミング練習とかもやってるんだ。<br>
-    平日夜はメタバース世界「VRChat」で遊んでるから、見かけたら声かけてくれよな!<br><br>
-
-    　ところでVSCodeって知ってるか?最高にクールなコードエディタなんだぜ!<br>
-    ChatGPTのおすすめでGitHubへホームページをプッシュしてみたんだがなかなか楽でいい。<br>
-    ひと昔みたいにFFFTPでアップロードする手間が省けて最高だぜ!<br>
-    　それと文章が補完されたり、テーマを変えられたりして超便利なんだ!この文章も自動生成だ。<br>
-    というか補完が優秀すぎて書きたい内容が見透かされているかのようだな。<br>
-</p><p><a href="https://twitter.com/shuminchuuu/status/1997546904138486069" target="_blank" rel="noopener">ホームページ公開時の投稿（2025年12月7日・別タブ）</a></p></section>
-<section class="home-section"><h2>◆ おすすめのツール・ゲーム</h2>{% include featured_projects.html %}</section>
-<section class="home-section"><h2>◆ 最近更新したもの</h2>{% include recent_projects.html %}<p><a href="/changelog.htm">すべての更新履歴を見る</a></p></section>
-<section class="home-section"><h2>◆ 最近のブログ</h2><ul>{% include blog_articles.html %}{% for article in all_articles limit:3 %}<li><time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date | date: '%Y/%m/%d' }}</time> · <a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></li>{% endfor %}</ul><a href="/blog/">記事一覧へ</a></section>
+<div class="home-columns">
+  <section class="home-section featured"><h2>おすすめのツール・ゲーム</h2>
+    {% include featured_projects.html %}
+  </section>
+  <section class="home-section home-models"><h2>自作3Dモデル</h2>
+    <div class="model-pair">
+      <a href="/portfolio.htm#aona"><img src="/images_portfolio/aona.jpg" alt="" width="520" height="520" loading="lazy"><span>葵那（Aona）</span></a>
+      <a href="/portfolio.htm#solder-stand"><img src="/images_portfolio/solder-stand.jpg" alt="" width="520" height="520" loading="lazy"><span>はんだリール作業スタンド</span></a>
+    </div>
+    <a href="/portfolio.htm#handmade">ほかの3Dモデルを見る →</a>
+  </section>
+  <section class="home-section"><h2>最近更新したもの</h2>{% include recent_projects.html %}<p><a href="/changelog.htm">すべての更新履歴を見る →</a></p></section>
+  <section class="home-section home-journal"><h2>最近のブログ</h2><ul>{% include blog_articles.html %}{% for article in all_articles limit:3 %}<li><time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date | date: '%Y/%m/%d' }}</time><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></li>{% endfor %}</ul><a href="/blog/">記事一覧へ →</a></section>
+</div>
 
 </main>
 </div>
