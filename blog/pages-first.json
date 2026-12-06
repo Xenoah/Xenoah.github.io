@@ -930,6 +930,41 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-06",
+      "title": "【X日記】2026-12-06 秋葉原二日目と工作の夜 ― 3650℃まで10秒ぐらい",
+      "article_digest": "ef9392b3346b4f74b76fb571c812660063b8c08b97499564891a61ef08166b3c",
+      "path": "blog/articles/2026-12-06-diary",
+      "permalink": "/blog/2026/12/06/diary/",
+      "content_sha256": "19704f8461eb99f409307cbc413f13d6fa922c6f434ff838a49f4587d05c1764",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2129182408574746678",
+        "https://x.com/shuminchuuu/status/2129198078255407300",
+        "https://x.com/shuminchuuu/status/2129201718110146727",
+        "https://x.com/shuminchuuu/status/2129208818550890598",
+        "https://x.com/shuminchuuu/status/2129216406944424237",
+        "https://x.com/shuminchuuu/status/2129366977118683271",
+        "https://x.com/shuminchuuu/status/2129372254106742784",
+        "https://x.com/shuminchuuu/status/2129396850243600576",
+        "https://x.com/shuminchuuu/status/2129419723121295733",
+        "https://x.com/shuminchuuu/status/2129444777213169817",
+        "https://x.com/shuminchuuu/status/2129502629797806424",
+        "https://x.com/shuminchuuu/status/2129525012281663615",
+        "https://x.com/shuminchuuu/status/2129401634161930725",
+        "https://x.com/shuminchuuu/status/2129504242591273299",
+        "https://x.com/shuminchuuu/status/2129529358763389067"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "90d9395aba9d1533dd46.webp",
+          "bytes": 28290,
+          "source_bytes": 29428,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
