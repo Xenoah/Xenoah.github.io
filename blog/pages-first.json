@@ -966,8 +966,129 @@
         }
       ]
     },
-{"date_jst":"2026-12-07","title":"【X日記】2026-12-07 道具と材料と配線図 ― ガラス繊維が扱えれば3DPでFRP印刷できる","article_digest":"0a96cf1e3a6cf8afa8b70749aa91ff3dc22c449cafef62529905184075119259","path":"blog/articles/2026-12-07-diary","permalink":"/blog/2026/12/07/diary/","content_sha256":"c63275d15a63fdf2e66df5513365783fa59d55994a0d5688e2206edf499e5cc9","source_urls":["https://x.com/shuminchuuu/status/2129537241492148535","https://x.com/shuminchuuu/status/2129549622028988654","https://x.com/shuminchuuu/status/2129559657039757781","https://x.com/shuminchuuu/status/2129704713503572461","https://x.com/shuminchuuu/status/2129776838226612493","https://x.com/shuminchuuu/status/2129820466558926867","https://x.com/shuminchuuu/status/2129880917737087112","https://x.com/shuminchuuu/status/2129886768266985626","https://x.com/shuminchuuu/status/2129893890778153014"],"note_url":"https://note.com/xenoah_memo/n/n4eab83688476","images":[{"file":"d91e620719806a2b0641.webp","bytes":30048,"source_bytes":31176,"width":800,"height":419}]}    ,
-    {"date_jst":"2026-12-08","title":"【X日記】2026-12-08 ハニカムを芯にしたサンドイッチパネル ― おもしれぇスライス設定思いついたわ","article_digest":"dc98adff20de7788502e438e03df51a139f63bf4ef7706283ae59f6f8eb56757","path":"blog/articles/2026-12-08-diary","permalink":"/blog/2026/12/08/diary/","content_sha256":"df7a311ee369ba15d6714ee48c35d7dd155e78323c1c11f3e68bbe5af8aa0605","source_urls":["https://x.com/shuminchuuu/status/2129902766554538356","https://x.com/shuminchuuu/status/2129904249379401825","https://x.com/shuminchuuu/status/2129904987107123499","https://x.com/shuminchuuu/status/2129906083502424117","https://x.com/shuminchuuu/status/2129907713136304376","https://x.com/shuminchuuu/status/2129913714996584661","https://x.com/shuminchuuu/status/2129919673047372154","https://x.com/shuminchuuu/status/2129933522257457568","https://x.com/shuminchuuu/status/2130065128125301007","https://x.com/shuminchuuu/status/2130137228668186997","https://x.com/shuminchuuu/status/2130145027993243687","https://x.com/shuminchuuu/status/2130143637740962208","https://x.com/shuminchuuu/status/2130183168317895160","https://x.com/shuminchuuu/status/2130237764688048203"],"note_url":"https://note.com/xenoah_memo/n/nf97837a42dd4","images":[{"file":"89d485140b792896c5be.webp","bytes":43280,"source_bytes":45050,"width":800,"height":419}]},
-    {"date_jst": "2026-12-09", "title": "【X日記】2026-12-09 Dotのメール取得と壁0造形 ― 一般形容詞3文字で取れたーー", "article_digest": "786cd6ea8748102f69ee154b69afc92dc24340fbb268be10eacd712e79d5680b", "path": "blog/articles/2026-12-09-diary", "permalink": "/blog/2026/12/09/diary/", "content_sha256": "28770ec410bf2222013b2b500432db0c080ec799b9b8965484308c27990344ea", "source_urls": ["https://x.com/shuminchuuu/status/2130598463817851385", "https://x.com/shuminchuuu/status/2130601492499632264", "https://x.com/shuminchuuu/status/2130469786253664452", "https://x.com/shuminchuuu/status/2130278458924417209", "https://x.com/shuminchuuu/status/2130314437097914369", "https://x.com/shuminchuuu/status/2130436829606453674", "https://x.com/shuminchuuu/status/2130579609733451850", "https://x.com/shuminchuuu/status/2130501294003810340", "https://x.com/shuminchuuu/status/2130596248214511691", "https://x.com/shuminchuuu/status/2130293757883084886"], "note_url": "https://note.com/xenoah_memo/n/ne8a6491d1a65", "images": [{"file": "d046c60f30a83e3935cf.webp", "bytes": 26116, "source_bytes": 27118, "width": 800, "height": 419}]}
+    {
+      "date_jst": "2026-12-07",
+      "title": "【X日記】2026-12-07 道具と材料と配線図 ― ガラス繊維が扱えれば3DPでFRP印刷できる",
+      "article_digest": "0a96cf1e3a6cf8afa8b70749aa91ff3dc22c449cafef62529905184075119259",
+      "path": "blog/articles/2026-12-07-diary",
+      "permalink": "/blog/2026/12/07/diary/",
+      "content_sha256": "c63275d15a63fdf2e66df5513365783fa59d55994a0d5688e2206edf499e5cc9",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2129537241492148535",
+        "https://x.com/shuminchuuu/status/2129549622028988654",
+        "https://x.com/shuminchuuu/status/2129559657039757781",
+        "https://x.com/shuminchuuu/status/2129704713503572461",
+        "https://x.com/shuminchuuu/status/2129776838226612493",
+        "https://x.com/shuminchuuu/status/2129820466558926867",
+        "https://x.com/shuminchuuu/status/2129880917737087112",
+        "https://x.com/shuminchuuu/status/2129886768266985626",
+        "https://x.com/shuminchuuu/status/2129893890778153014"
+      ],
+      "note_url": "https://note.com/xenoah_memo/n/n4eab83688476",
+      "images": [
+        {
+          "file": "d91e620719806a2b0641.webp",
+          "bytes": 30048,
+          "source_bytes": 31176,
+          "width": 800,
+          "height": 419
+        }
+      ]
+    },
+    {
+      "date_jst": "2026-12-08",
+      "title": "【X日記】2026-12-08 ハニカムを芯にしたサンドイッチパネル ― おもしれぇスライス設定思いついたわ",
+      "article_digest": "dc98adff20de7788502e438e03df51a139f63bf4ef7706283ae59f6f8eb56757",
+      "path": "blog/articles/2026-12-08-diary",
+      "permalink": "/blog/2026/12/08/diary/",
+      "content_sha256": "df7a311ee369ba15d6714ee48c35d7dd155e78323c1c11f3e68bbe5af8aa0605",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2129902766554538356",
+        "https://x.com/shuminchuuu/status/2129904249379401825",
+        "https://x.com/shuminchuuu/status/2129904987107123499",
+        "https://x.com/shuminchuuu/status/2129906083502424117",
+        "https://x.com/shuminchuuu/status/2129907713136304376",
+        "https://x.com/shuminchuuu/status/2129913714996584661",
+        "https://x.com/shuminchuuu/status/2129919673047372154",
+        "https://x.com/shuminchuuu/status/2129933522257457568",
+        "https://x.com/shuminchuuu/status/2130065128125301007",
+        "https://x.com/shuminchuuu/status/2130137228668186997",
+        "https://x.com/shuminchuuu/status/2130145027993243687",
+        "https://x.com/shuminchuuu/status/2130143637740962208",
+        "https://x.com/shuminchuuu/status/2130183168317895160",
+        "https://x.com/shuminchuuu/status/2130237764688048203"
+      ],
+      "note_url": "https://note.com/xenoah_memo/n/nf97837a42dd4",
+      "images": [
+        {
+          "file": "89d485140b792896c5be.webp",
+          "bytes": 43280,
+          "source_bytes": 45050,
+          "width": 800,
+          "height": 419
+        }
+      ]
+    },
+    {
+      "date_jst": "2026-12-09",
+      "title": "【X日記】2026-12-09 Dotのメール取得と壁0造形 ― 一般形容詞3文字で取れたーー",
+      "article_digest": "786cd6ea8748102f69ee154b69afc92dc24340fbb268be10eacd712e79d5680b",
+      "path": "blog/articles/2026-12-09-diary",
+      "permalink": "/blog/2026/12/09/diary/",
+      "content_sha256": "28770ec410bf2222013b2b500432db0c080ec799b9b8965484308c27990344ea",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2130598463817851385",
+        "https://x.com/shuminchuuu/status/2130601492499632264",
+        "https://x.com/shuminchuuu/status/2130469786253664452",
+        "https://x.com/shuminchuuu/status/2130278458924417209",
+        "https://x.com/shuminchuuu/status/2130314437097914369",
+        "https://x.com/shuminchuuu/status/2130436829606453674",
+        "https://x.com/shuminchuuu/status/2130579609733451850",
+        "https://x.com/shuminchuuu/status/2130501294003810340",
+        "https://x.com/shuminchuuu/status/2130596248214511691",
+        "https://x.com/shuminchuuu/status/2130293757883084886"
+      ],
+      "note_url": "https://note.com/xenoah_memo/n/ne8a6491d1a65",
+      "images": [
+        {
+          "file": "d046c60f30a83e3935cf.webp",
+          "bytes": 26116,
+          "source_bytes": 27118,
+          "width": 800,
+          "height": 419
+        }
+      ]
+    },
+    {
+      "date_jst": "2026-12-10",
+      "title": "【X日記】2026-12-10 線形代数の行列と格闘 ― 行と列同士かけるの!?",
+      "article_digest": "caf0d9ae6889019840bb6071e9c025c41bf1fd014016ec93a176edaa2ce366c6",
+      "path": "blog/articles/2026-12-10-diary",
+      "permalink": "/blog/2026/12/10/diary/",
+      "content_sha256": "dd374fd03b4c9cad14f092d61fb750a77d6b4f94dc77eee301969a6a5091d259",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2130633849566892109",
+        "https://x.com/shuminchuuu/status/2130643949513752800",
+        "https://x.com/shuminchuuu/status/2130647038832644520",
+        "https://x.com/shuminchuuu/status/2130647915681239119",
+        "https://x.com/shuminchuuu/status/2130648718907199827",
+        "https://x.com/shuminchuuu/status/2130651014839857207",
+        "https://x.com/shuminchuuu/status/2130660233798418492",
+        "https://x.com/shuminchuuu/status/2130869050704331121",
+        "https://x.com/shuminchuuu/status/2130907597201174703",
+        "https://x.com/shuminchuuu/status/2130971828869005454",
+        "https://x.com/shuminchuuu/status/2130972971984671127"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "e65c980673db94a4df63.webp",
+          "bytes": 23334,
+          "source_bytes": 23706,
+          "width": 800,
+          "height": 419
+        }
+      ]
+    }
   ]
 }
