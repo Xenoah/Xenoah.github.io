@@ -1089,6 +1089,35 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-11",
+      "title": "【X日記】2026-12-11 FAという仕事の解像度 ― どう頑張っても一定以上の速度で動けない",
+      "article_digest": "f7783660f40086e68967fc2f2b17b61eb4bbf08de2105c24ff7a7fd99bab8f1c",
+      "path": "blog/articles/2026-12-11-diary",
+      "permalink": "/blog/2026/12/11/diary/",
+      "content_sha256": "7b389917d064127ca4651b7bb46ff8bd2b961c4958495232e1543feabd8005b4",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2131341834211283289",
+        "https://x.com/shuminchuuu/status/2131330771050778725",
+        "https://x.com/shuminchuuu/status/2131001011728970061",
+        "https://x.com/shuminchuuu/status/2131015092020129987",
+        "https://x.com/shuminchuuu/status/2131226254137594151",
+        "https://x.com/shuminchuuu/status/2131270384775471248",
+        "https://x.com/shuminchuuu/status/2130993154514190559",
+        "https://x.com/shuminchuuu/status/2131326518198771898",
+        "https://x.com/shuminchuuu/status/2131148962107392059"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "36b58ad43e02c26230cf.webp",
+          "bytes": 18300,
+          "source_bytes": 19050,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
