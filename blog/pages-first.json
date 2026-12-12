@@ -1118,6 +1118,41 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-12",
+      "title": "【X日記】2026-12-12 ローカルで回す道具立て ― No AI狩りが始まりそうな気がして怖い",
+      "article_digest": "ecec2798eb01632aacbfc2b3acc43fe7f3584f8457f5116a1eb33a26b03611b8",
+      "path": "blog/articles/2026-12-12-diary",
+      "permalink": "/blog/2026/12/12/diary/",
+      "content_sha256": "85f129bc03a576fd4de2217f9c56acc87be1133cb95098176d0465e283ea68c6",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2131379979607003559",
+        "https://x.com/shuminchuuu/status/2131385193709932748",
+        "https://x.com/shuminchuuu/status/2131391179975774535",
+        "https://x.com/shuminchuuu/status/2131570924940067141",
+        "https://x.com/shuminchuuu/status/2131601570337026409",
+        "https://x.com/shuminchuuu/status/2131610631300165862",
+        "https://x.com/shuminchuuu/status/2131628901290201160",
+        "https://x.com/shuminchuuu/status/2131647190506590473",
+        "https://x.com/shuminchuuu/status/2131663421200593255",
+        "https://x.com/shuminchuuu/status/2131665233932656953",
+        "https://x.com/shuminchuuu/status/2131665707708653816",
+        "https://x.com/shuminchuuu/status/2131679329369145676",
+        "https://x.com/shuminchuuu/status/2131687736151269424",
+        "https://x.com/shuminchuuu/status/2131694327927820637",
+        "https://x.com/shuminchuuu/status/2131694802291036640"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "a6763fe5727e799f3f59.webp",
+          "bytes": 29278,
+          "source_bytes": 30338,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
