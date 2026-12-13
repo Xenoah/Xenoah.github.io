@@ -1153,6 +1153,41 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-13",
+      "title": "【X日記】2026-12-13 ローカル生成とツクヨミ潜入 ― Museから量子コンピュータの実機が扱えるらしい",
+      "article_digest": "f54f4cb06e0e9472377ae447f1886eb5427870ac5c39d0fae9faca7232e3e134",
+      "path": "blog/articles/2026-12-13-diary",
+      "permalink": "/blog/2026/12/13/diary/",
+      "content_sha256": "46053e50707beed8ac0503bf0e7346115f678253eb7b413ddd3076908c5aed46",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2131714668184178797",
+        "https://x.com/shuminchuuu/status/2131718098449473698",
+        "https://x.com/shuminchuuu/status/2131720112269037950",
+        "https://x.com/shuminchuuu/status/2131726437032050880",
+        "https://x.com/shuminchuuu/status/2131751688306565267",
+        "https://x.com/shuminchuuu/status/2131732025564709093",
+        "https://x.com/shuminchuuu/status/2131766464239849722",
+        "https://x.com/shuminchuuu/status/2131775355942002977",
+        "https://x.com/shuminchuuu/status/2131960505732673845",
+        "https://x.com/shuminchuuu/status/2132024802344862054",
+        "https://x.com/shuminchuuu/status/2131909760605888886",
+        "https://x.com/shuminchuuu/status/2131894129177285001",
+        "https://x.com/shuminchuuu/status/2131912838004580571",
+        "https://x.com/shuminchuuu/status/2132043195106402655",
+        "https://x.com/shuminchuuu/status/2132050288098021729"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "1a65cec23cda16f78c5b.webp",
+          "bytes": 28226,
+          "source_bytes": 28900,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
