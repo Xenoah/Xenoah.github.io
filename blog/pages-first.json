@@ -1188,6 +1188,42 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-14",
+      "title": "【X日記】2026-12-14 3Dアバター生成とリテイクの反復 ― 6.2比で3倍使えるっぽい",
+      "article_digest": "7c6bd4dc95980d418bd21e88017e60b164539119123fe261e7f5c8f52a3198ae",
+      "path": "blog/articles/2026-12-14-diary",
+      "permalink": "/blog/2026/12/14/diary/",
+      "content_sha256": "cb837cb940eb7929832d6f1a80c3b550e188cb8e1d71c1cad4b8fbc358145e44",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2132077473110405220",
+        "https://x.com/shuminchuuu/status/2132097908304740412",
+        "https://x.com/shuminchuuu/status/2132113747854672004",
+        "https://x.com/shuminchuuu/status/2132117108624609505",
+        "https://x.com/shuminchuuu/status/2132120064250003885",
+        "https://x.com/shuminchuuu/status/2132122048059277494",
+        "https://x.com/shuminchuuu/status/2132130862817050972",
+        "https://x.com/shuminchuuu/status/2132281740601577751",
+        "https://x.com/shuminchuuu/status/2132313315586273583",
+        "https://x.com/shuminchuuu/status/2132317134915289395",
+        "https://x.com/shuminchuuu/status/2132357446995972132",
+        "https://x.com/shuminchuuu/status/2132409598779002979",
+        "https://x.com/shuminchuuu/status/2132410885964497129",
+        "https://x.com/shuminchuuu/status/2132428310831636702",
+        "https://x.com/shuminchuuu/status/2132424026631106849",
+        "https://x.com/shuminchuuu/status/2132410215517814950"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "85a5c9f7430d9f45f332.webp",
+          "bytes": 27862,
+          "source_bytes": 28898,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
