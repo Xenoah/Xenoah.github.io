@@ -1224,6 +1224,41 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-15",
+      "title": "【X日記】2026-12-15 作って、直して、公開する ― プログラムのお医者さんになるんじゃなかろーか",
+      "article_digest": "b500f99f5735d16bfa050e5e92c2d4c51b7d7c0ef59c0be7ec9ae5341e212985",
+      "path": "blog/articles/2026-12-15-diary",
+      "permalink": "/blog/2026/12/15/diary/",
+      "content_sha256": "25aa1071e52cd64bea01436203ec979ad60ef7e0604f04b054567e3f1f76edbe",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2132434703621951559",
+        "https://x.com/shuminchuuu/status/2132434873541595185",
+        "https://x.com/shuminchuuu/status/2132442854010364402",
+        "https://x.com/shuminchuuu/status/2132474210073346120",
+        "https://x.com/shuminchuuu/status/2132453583736181123",
+        "https://x.com/shuminchuuu/status/2132461163023843758",
+        "https://x.com/shuminchuuu/status/2132467435383259444",
+        "https://x.com/shuminchuuu/status/2132486334430486654",
+        "https://x.com/shuminchuuu/status/2132487600590266389",
+        "https://x.com/shuminchuuu/status/2132498931385082127",
+        "https://x.com/shuminchuuu/status/2132610571078103128",
+        "https://x.com/shuminchuuu/status/2132674370468560956",
+        "https://x.com/shuminchuuu/status/2132677550942138583",
+        "https://x.com/shuminchuuu/status/2132776775415374033",
+        "https://x.com/shuminchuuu/status/2132778342906507766"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "631fa3dd1ebeaaf50a3c.webp",
+          "bytes": 35186,
+          "source_bytes": 36340,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
