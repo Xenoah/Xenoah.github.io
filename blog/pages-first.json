@@ -1259,6 +1259,40 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-16",
+      "title": "【X日記】2026-12-16 Astraの量産と計測の作法 ― コスパヤヴァすぎる",
+      "article_digest": "73af62592ed3557cd88c5eceb2d463eeeecab281968e501502d38ef279fa699a",
+      "path": "blog/articles/2026-12-16-diary",
+      "permalink": "/blog/2026/12/16/diary/",
+      "content_sha256": "e59150e34e94ff473f7ab3af7b3d9cbd0a453cf4a9ca2bed6eb741e6d3ecb3b1",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2132795691412197481",
+        "https://x.com/shuminchuuu/status/2132801419178840152",
+        "https://x.com/shuminchuuu/status/2132807613318676836",
+        "https://x.com/shuminchuuu/status/2132813374304235611",
+        "https://x.com/shuminchuuu/status/2132817881129996685",
+        "https://x.com/shuminchuuu/status/2132859204704821398",
+        "https://x.com/shuminchuuu/status/2133006594120270178",
+        "https://x.com/shuminchuuu/status/2133040715471184373",
+        "https://x.com/shuminchuuu/status/2133082076010426520",
+        "https://x.com/shuminchuuu/status/2133121948557455454",
+        "https://x.com/shuminchuuu/status/2133124669133967451",
+        "https://x.com/shuminchuuu/status/2133125004707430727",
+        "https://x.com/shuminchuuu/status/2133130663100588173",
+        "https://x.com/shuminchuuu/status/2133148220331311451"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "bc742fcdfd4990938fe5.webp",
+          "bytes": 31066,
+          "source_bytes": 31988,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
