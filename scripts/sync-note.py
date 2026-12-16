@@ -137,7 +137,7 @@ class Images:
         self.stats.append({'file':name,'source_bytes':len(raw),'bytes':len(output),'width':im.width,'height':im.height})
         return result
 
-def clean_body(body, images):
+def clean_body(body, images, note_url=None):
     if not isinstance(body,str) or not body.strip(): raise SyncError('Missing public article body')
     soup=BeautifulSoup(body,'html.parser')
     # Unexpected embed shapes must be reviewed, never unwrapped into stored prose.
@@ -149,8 +149,17 @@ def clean_body(body, images):
     # Dispose of embedded source text BEFORE any serialization, description, image or logging.
     for figure in list(soup.select('figure[embedded-service], figure[data-src]')):
         source=figure.get('data-src',''); match=X_URL.fullmatch(source)
+        service=figure.get('embedded-service','')
+        identifier=figure.get('data-identifier','')
         figure.clear(); figure.attrs={}
-        if match:
+        if service=='note-sound' and source in ('','null') and re.fullmatch(r'[0-9a-f]{32}',identifier or ''):
+            # note's own audio player has no public source URL in the body;
+            # mirror it as a link back to the note article, never as raw markup.
+            if note_url and safe_link(note_url):
+                a=soup.new_tag('a',href=note_url);a.string='音声をnoteで聴く';figure.append(a)
+            else:
+                figure.string='音声はnote版で再生できます'
+        elif match:
             block=soup.new_tag('blockquote',attrs={'class':'twitter-tweet','data-dnt':'true','data-cards':'hidden','data-conversation':'none'})
             a=soup.new_tag('a',href='https://x.com/shuminchuuu/status/'+match.group(1));a.string='Xで出典を読む';block.append(a);figure.append(block)
         elif safe_link(source):
@@ -199,7 +208,7 @@ def render(note, stage, pinned_date=None):
         date=pinned_date
     slug='note-'+key; dirname=date+'-'+slug;folder=stage/dirname;folder.mkdir()
     images=Images(folder,'/blog/articles/'+dirname)
-    body,description,embeds=clean_body(note['body'],images)
+    body,description,embeds=clean_body(note['body'],images,f'https://note.com/{ACCOUNT}/n/{key}')
     cover=images.add(note['eyecatch']) if note.get('eyecatch') else None
     tags=[a['hashtag']['name'].lstrip('#') for a in note.get('hashtag_notes',[])]
     note_url=f'https://note.com/{ACCOUNT}/n/{key}'
