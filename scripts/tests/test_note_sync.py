@@ -22,6 +22,17 @@ class TestSync(unittest.TestCase):
  def test_changed_embed_rejected(self):
   for body in ['<div embedded-service="twitter">RAW</div>','<div data-src="https://x.com/shuminchuuu/status/1">RAW</div>','<div class="embed-unknown">RAW</div>']:
    with self.assertRaises(m.SyncError):m.clean_body(body,NoImages())
+ def test_note_sound_embed_becomes_note_link(self):
+  body='<p>曲。</p><figure name="x" id="x" data-src="null" data-identifier="481d7ca0ffd000550d2594b99415b8a2" embedded-service="note-sound" embedded-content-key="emb3ab81b3da0d7">RAW PLAYER</figure>'
+  out,desc,count=m.clean_body(body,NoImages(),'https://note.com/xenoah_memo/n/n8fbe2ca86855')
+  self.assertNotIn('RAW',out);self.assertNotIn('481d7ca0',out);self.assertIn('音声をnoteで聴く',out);self.assertIn('https://note.com/xenoah_memo/n/n8fbe2ca86855',out)
+ def test_note_sound_bad_identifier_rejected(self):
+  for ident in ['null','xyz','481d7ca0']:
+   body=f'<figure data-src="null" data-identifier="{ident}" embedded-service="note-sound">RAW</figure>'
+   with self.assertRaises(m.SyncError):m.clean_body(body,NoImages(),'https://note.com/xenoah_memo/n/n8fbe2ca86855')
+ def test_unknown_service_still_rejected(self):
+  body='<figure data-src="null" data-identifier="481d7ca0ffd000550d2594b99415b8a2" embedded-service="unknown-sound">RAW</figure>'
+  with self.assertRaises(m.SyncError):m.clean_body(body,NoImages(),'https://note.com/xenoah_memo/n/n8fbe2ca86855')
  def test_standalone_tweet_stripped(self):
   out,_,_=m.clean_body('<blockquote class="twitter-tweet">RAW<a href="https://x.com/shuminchuuu/status/1">Date</a></blockquote>',NoImages());self.assertNotIn('RAW',out)
  def test_thirdparty_tweet_rejected(self):
