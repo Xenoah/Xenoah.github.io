@@ -994,5 +994,63 @@
     "sourceUrl": "https://github.com/Xenoah/muse-verification-data",
     "sourceOnlyReason": "検証データリポジトリ（GitHubで公開）",
     "updated": "2026-11-24"
+  },
+  {
+    "id": "linino-one",
+    "title": "Linino ONE - Webコントロールセンター",
+    "description": "Linino ONE本体で動くWebコンソール。GPIO・ADC・PWMの操作と自動化、システム監視に対応し、MCUファームウェアのバックアップ・復元も収録。",
+    "category": "software",
+    "pagesUrl": null,
+    "sourceUrl": "https://github.com/Xenoah/linino-one",
+    "sourceOnlyReason": "組み込みボード用ソフトウェア",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "linino-matrix-clock",
+    "title": "Linino Matrix Clock - LEDマトリクス時計",
+    "description": "Linino ONEとMAX7219 8x32 LEDマトリクスで作るLEDマトリクス時計。Linux側が時刻・天気・表示内容を決め、MCUが約140fpsで描画する。",
+    "category": "software",
+    "pagesUrl": null,
+    "sourceUrl": "https://github.com/Xenoah/linino-matrix-clock",
+    "sourceOnlyReason": "組み込みファームウェア",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "androidapp-bokashi-tracker",
+    "title": "ぼかし手帖",
+    "description": "写真と動画のモザイク編集Androidアプリ。顔・全身の自動検出と、指で囲んだ対象の追跡を組み合わせられ、端末内で処理する。",
+    "category": "images",
+    "pagesUrl": null,
+    "sourceUrl": "https://github.com/Xenoah/androidapp-bokashi-tracker",
+    "sourceOnlyReason": "Android用アプリ",
+    "updated": "2026-12-08"
+  },
+  {
+    "id": "pcb-robot6axis-stamp-s3",
+    "title": "MicroRobot-6 Rev E - Stamp-S3A基板検討",
+    "description": "Stamp-S3Aを使った6軸ロボット用基板のRev E検討。12出力の信号処理は実装・ビルド済みだが、24V電源が未成立のため製造・実機書込・通電は保留と明記されている。",
+    "category": "data",
+    "pagesUrl": null,
+    "sourceUrl": "https://github.com/Xenoah/pcb_robot6axis_stamp-s3",
+    "sourceOnlyReason": "基板設計データ",
+    "updated": "2026-12-12"
+  },
+  {
+    "id": "world-yukihuru-akiba",
+    "title": "雪降る秋葉原",
+    "description": "日没後の秋葉原電気街をイメージした一人称の散策作品。雪の交差点や高架、自販機などをブラウザで歩ける。",
+    "category": "games",
+    "pagesUrl": "https://xenoah.github.io/world_yukihuru-akiba/",
+    "sourceUrl": "https://github.com/Xenoah/world_yukihuru-akiba",
+    "updated": "2026-12-13"
+  },
+  {
+    "id": "websim-industry-robot",
+    "title": "AURUM AR-06 - 産業用ロボットシミュレーター",
+    "description": "金色の6軸垂直多関節ロボットをブラウザで操作できる3Dシミュレーター。各軸・直交座標での姿勢指定、二爪ハンド、ティーチング再生に対応する。",
+    "category": "games",
+    "pagesUrl": "https://xenoah.github.io/websim_industry-robot/",
+    "sourceUrl": "https://github.com/Xenoah/websim_industry-robot",
+    "updated": "2026-12-14"
   }
 ]
