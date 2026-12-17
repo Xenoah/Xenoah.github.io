@@ -1293,6 +1293,39 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-17",
+      "title": "【X日記】2026-12-17 汎用LLMが専門ツールを飲み込む日 ― RXとTX間違えますた",
+      "article_digest": "daa72d7bc48019ac2acca74c7aeb3d6981ae9ab041d261ad4580761e6cfe03fd",
+      "path": "blog/articles/2026-12-17-diary",
+      "permalink": "/blog/2026/12/17/diary/",
+      "content_sha256": "c45e0c07d8dd1814535d660d4c50edecdb000fafb94d6b0c0b54db26469c83c3",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2133159170161405977",
+        "https://x.com/shuminchuuu/status/2133161753303540108",
+        "https://x.com/shuminchuuu/status/2133162983207612850",
+        "https://x.com/shuminchuuu/status/2133168984686289274",
+        "https://x.com/shuminchuuu/status/2133215305073852628",
+        "https://x.com/shuminchuuu/status/2133211669861994834",
+        "https://x.com/shuminchuuu/status/2133367424326254925",
+        "https://x.com/shuminchuuu/status/2133403290062999670",
+        "https://x.com/shuminchuuu/status/2133206087948231035",
+        "https://x.com/shuminchuuu/status/2133207811878445220",
+        "https://x.com/shuminchuuu/status/2133197988520726970",
+        "https://x.com/shuminchuuu/status/2133444139991912949",
+        "https://x.com/shuminchuuu/status/2133499346733899914"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "e9c039fe17101fe65bff.webp",
+          "bytes": 40558,
+          "source_bytes": 42012,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
