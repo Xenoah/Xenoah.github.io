@@ -1326,6 +1326,41 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-18",
+      "title": "【X日記】2026-12-18 電気街Rev8と、100m先を追うレーザー ― スマホは2台あった方がいい",
+      "article_digest": "8517002d2cfd168aa2aab027195a3e1d9e1fcf8d44544e9e1ffd6a58a8ba1f8f",
+      "path": "blog/articles/2026-12-18-diary",
+      "permalink": "/blog/2026/12/18/diary/",
+      "content_sha256": "03f51dc44c8015b48246e16d623f7510a2ad61523d7116ab55e29bb00c2e6cae",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2133528577132077232",
+        "https://x.com/shuminchuuu/status/2133534254378389767",
+        "https://x.com/shuminchuuu/status/2133535619414376959",
+        "https://x.com/shuminchuuu/status/2133536216028954712",
+        "https://x.com/shuminchuuu/status/2133697919354372338",
+        "https://x.com/shuminchuuu/status/2133556609909719331",
+        "https://x.com/shuminchuuu/status/2133560795481207255",
+        "https://x.com/shuminchuuu/status/2133853601994866770",
+        "https://x.com/shuminchuuu/status/2133855882350076273",
+        "https://x.com/shuminchuuu/status/2133869425862541443",
+        "https://x.com/shuminchuuu/status/2133872889204293874",
+        "https://x.com/shuminchuuu/status/2133877192182632820",
+        "https://x.com/shuminchuuu/status/2133762539582328910",
+        "https://x.com/shuminchuuu/status/2133555396388512208",
+        "https://x.com/shuminchuuu/status/2133546557740085570"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "345d39d7a914e9968c5d.webp",
+          "bytes": 41346,
+          "source_bytes": 42648,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
