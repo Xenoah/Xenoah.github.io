@@ -1361,6 +1361,47 @@
           "height": 419
         }
       ]
+  },
+    
+    {
+      "date_jst": "2026-12-19",
+      "title": "【X日記】2026-12-19 ミニPCを仕上げてVketRealへ ― シャットダウンしたら終わる",
+      "article_digest": "2d5a40321bee39dc7ec92cb17a087eae5337f343e980f3577ca1ff28b0af4470",
+      "path": "blog/articles/2026-12-19-diary",
+      "permalink": "/blog/2026/12/19/diary/",
+      "content_sha256": "c1b6ba0cfccb90a2c449c09744e1bdf7cc5fbe12a5e7929e76a57885f8e9c4c3",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2133932158171644387",
+        "https://x.com/shuminchuuu/status/2133933186493337881",
+        "https://x.com/shuminchuuu/status/2133937276195651955",
+        "https://x.com/shuminchuuu/status/2133941807440613392",
+        "https://x.com/shuminchuuu/status/2134083754394263957",
+        "https://x.com/shuminchuuu/status/2134110178190709119",
+        "https://x.com/shuminchuuu/status/2134125161423188021",
+        "https://x.com/shuminchuuu/status/2134125690966695950",
+        "https://x.com/shuminchuuu/status/2134130724760604942",
+        "https://x.com/shuminchuuu/status/2134152459580817461",
+        "https://x.com/shuminchuuu/status/2134162135877906734",
+        "https://x.com/shuminchuuu/status/2134172224227811586",
+        "https://x.com/shuminchuuu/status/2134182340868059496",
+        "https://x.com/shuminchuuu/status/2134183630046113950",
+        "https://x.com/shuminchuuu/status/2134185251182420284",
+        "https://x.com/shuminchuuu/status/2134186368603660647",
+        "https://x.com/shuminchuuu/status/2134191124537352667",
+        "https://x.com/shuminchuuu/status/2134225514701447523",
+        "https://x.com/shuminchuuu/status/2134228713554509994",
+        "https://x.com/shuminchuuu/status/2134235763676152059"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "9ac9f4ad02b1d0e37886.webp",
+          "bytes": 38294,
+          "source_bytes": 39816,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
