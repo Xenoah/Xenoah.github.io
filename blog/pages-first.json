@@ -1361,8 +1361,7 @@
           "height": 419
         }
       ]
-  },
-    
+    },
     {
       "date_jst": "2026-12-19",
       "title": "【X日記】2026-12-19 ミニPCを仕上げてVketRealへ ― シャットダウンしたら終わる",
@@ -1398,6 +1397,46 @@
           "file": "9ac9f4ad02b1d0e37886.webp",
           "bytes": 38294,
           "source_bytes": 39816,
+          "width": 800,
+          "height": 419
+        }
+      ]
+    },
+    {
+      "date_jst": "2026-12-20",
+      "title": "【X日記】2026-12-20 秋HUBの乾杯から初雪の日曜日へ ― ポケットの中にはティッシュ片1つ",
+      "article_digest": "e13935a206f7f18e529b0b2cd9bf19b3afd65e3513fff5c660b73e94afaa679a",
+      "path": "blog/articles/2026-12-20-diary",
+      "permalink": "/blog/2026/12/20/diary/",
+      "content_sha256": "486bb28b433e8a1c839cecb2a981ee12e05d4b6a21c886d9c78f04a7dea76a36",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2134245903259312266",
+        "https://x.com/shuminchuuu/status/2134248555909202030",
+        "https://x.com/shuminchuuu/status/2134271200247288072",
+        "https://x.com/shuminchuuu/status/2134281018597327251",
+        "https://x.com/shuminchuuu/status/2134295095675666801",
+        "https://x.com/shuminchuuu/status/2134299132659667140",
+        "https://x.com/shuminchuuu/status/2134303918721315137",
+        "https://x.com/shuminchuuu/status/2134282310635884880",
+        "https://x.com/shuminchuuu/status/2134289030036545596",
+        "https://x.com/shuminchuuu/status/2134444918395580688",
+        "https://x.com/shuminchuuu/status/2134488483465134374",
+        "https://x.com/shuminchuuu/status/2134492114298020069",
+        "https://x.com/shuminchuuu/status/2134499236750450941",
+        "https://x.com/shuminchuuu/status/2134513357432750109",
+        "https://x.com/shuminchuuu/status/2134551687335694688",
+        "https://x.com/shuminchuuu/status/2134505750768845093",
+        "https://x.com/shuminchuuu/status/2134576565543694662",
+        "https://x.com/shuminchuuu/status/2134591259050426539",
+        "https://x.com/shuminchuuu/status/2134599208238002333",
+        "https://x.com/shuminchuuu/status/2134604706819485908"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "2dcfe6ff0c8c03837bf1.webp",
+          "bytes": 45176,
+          "source_bytes": 46670,
           "width": 800,
           "height": 419
         }
