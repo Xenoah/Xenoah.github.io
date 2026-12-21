@@ -1441,6 +1441,44 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-21",
+      "title": "【X日記】2026-12-21 コーンの匂いの部屋と2KBの言語モデル ― 室内がコーンで満たされる時",
+      "article_digest": "8a8b2815cefbaeaef6cee8f81d5cf970ff8fd74d1b3f8f2450843555013a8a1c",
+      "path": "blog/articles/2026-12-21-diary",
+      "permalink": "/blog/2026/12/21/diary/",
+      "content_sha256": "4cc742f68ea45a5e661bacebadcf8392a333261a5ef8b26db693b23719ed3dda",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2134606207654727703",
+        "https://x.com/shuminchuuu/status/2134619669038272763",
+        "https://x.com/shuminchuuu/status/2134664940258812226",
+        "https://x.com/shuminchuuu/status/2134621343807336833",
+        "https://x.com/shuminchuuu/status/2134629304550228303",
+        "https://x.com/shuminchuuu/status/2134630509217190055",
+        "https://x.com/shuminchuuu/status/2134631124789833740",
+        "https://x.com/shuminchuuu/status/2134631805563318531",
+        "https://x.com/shuminchuuu/status/2134633516042444902",
+        "https://x.com/shuminchuuu/status/2134669016170127450",
+        "https://x.com/shuminchuuu/status/2134850796814790798",
+        "https://x.com/shuminchuuu/status/2134851398181507523",
+        "https://x.com/shuminchuuu/status/2134851675206885693",
+        "https://x.com/shuminchuuu/status/2134894216304337350",
+        "https://x.com/shuminchuuu/status/2134938450671632657",
+        "https://x.com/shuminchuuu/status/2134954526763557186",
+        "https://x.com/shuminchuuu/status/2134957533634638079",
+        "https://x.com/shuminchuuu/status/2134959757282910488"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "1e529bb917d7340e330a.webp",
+          "bytes": 36112,
+          "source_bytes": 37194,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
