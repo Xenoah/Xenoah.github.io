@@ -1479,6 +1479,35 @@
           "height": 419
         }
       ]
+    }, { "date_jst": "2026-12-22",
+      "title": "【X日記】2026-12-22 左利きの筆順と、脳波で振る尻尾 ― ダメなお手本すぎるプロンプトがこちら",
+      "article_digest": "b0fc4d42d90178cf263ef89e2b40290e1cfd203aed39eb9afa705d6921417d66",
+      "path": "blog/articles/2026-12-22-diary",
+      "permalink": "/blog/2026/12/22/diary/",
+      "content_sha256": "3c6fc2aa27f62a83ed874e8e2611c2b9c77cf305fc18bd695e78256769710164",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2134978655730467255",
+        "https://x.com/shuminchuuu/status/2134990800605905309",
+        "https://x.com/shuminchuuu/status/2134996952895136168",
+        "https://x.com/shuminchuuu/status/2135020005200662985",
+        "https://x.com/shuminchuuu/status/2135009935792779380",
+        "https://x.com/shuminchuuu/status/2135180983611826392",
+        "https://x.com/shuminchuuu/status/2135211888481071484",
+        "https://x.com/shuminchuuu/status/2135214421593182688",
+        "https://x.com/shuminchuuu/status/2135307383991841221",
+        "https://x.com/shuminchuuu/status/2135322002445746600",
+        "https://x.com/shuminchuuu/status/2134993326176899414"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "72e6e8170ee7322be3c5.webp",
+          "bytes": 35682,
+          "source_bytes": 37198,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
