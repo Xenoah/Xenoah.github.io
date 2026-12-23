@@ -1510,6 +1510,38 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-23",
+      "title": "【X日記】2026-12-23 収まらなかった会話モデルと、夜道で気づく目の計算 ― 【悲報】モデル収まらないので断念",
+      "article_digest": "61e66eb930fd487a80c862fa99bac56dfa6771cfb10df81416c7b9187a035ab8",
+      "path": "blog/articles/2026-12-23-diary",
+      "permalink": "/blog/2026/12/23/diary/",
+      "content_sha256": "3021aab6df6d23a8d81b2a4accccb875a7035434596a93a63e076d02d65da926",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2135335614551863370",
+        "https://x.com/shuminchuuu/status/2135343024628789426",
+        "https://x.com/shuminchuuu/status/2135345065648431471",
+        "https://x.com/shuminchuuu/status/2135351612793319921",
+        "https://x.com/shuminchuuu/status/2135352623184355822",
+        "https://x.com/shuminchuuu/status/2135356845242105921",
+        "https://x.com/shuminchuuu/status/2135359209114091894",
+        "https://x.com/shuminchuuu/status/2135392009817145442",
+        "https://x.com/shuminchuuu/status/2135341837519114593",
+        "https://x.com/shuminchuuu/status/2135618690620240158",
+        "https://x.com/shuminchuuu/status/2135664713078096009",
+        "https://x.com/shuminchuuu/status/2135681026575990885"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "9a6a747d13c112b9c085.webp",
+          "bytes": 47202,
+          "source_bytes": 49118,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
