@@ -1549,7 +1549,7 @@
       "article_digest": "d63ba53b4609b7dcc14004823b0629b2fb9842d45d3afdbfdeffa0fb1b28b410",
       "path": "blog/articles/2026-12-24-diary",
       "permalink": "/blog/2026/12/24/diary/",
-      "content_sha256": "a18d29624b632661575e08b8eb2b7a2ec106574eaa35f1858737b4caccdc3c5c",
+      "content_sha256": "c9a706fda33daaea027088e8ae86ceab2cdf02f8f9aa221fae024322242b2f33",
       "source_urls": [
         "https://x.com/shuminchuuu/status/2135692609469153339",
         "https://x.com/shuminchuuu/status/2135695269400613267",
@@ -1564,7 +1564,7 @@
         "https://x.com/shuminchuuu/status/2136020187300462709",
         "https://x.com/shuminchuuu/status/2136028453283811736"
       ],
-      "note_url": null,
+      "note_url": "https://note.com/xenoah_memo/n/n323b9af9df82",
       "images": [
         {
           "file": "ed8f3279d68279e75a2d.webp",
@@ -1581,7 +1581,7 @@
       "article_digest": "2f999721df8bc5c7784d3adb3dbb8580d1b7ca3cb00fc1ef03346eafd9854ade",
       "path": "blog/articles/2026-12-25-diary",
       "permalink": "/blog/2026/12/25/diary/",
-      "content_sha256": "c7491d53d03e1b39c0ff979e20d06258e1a65c2ea59ce892fa024414e42ff889",
+      "content_sha256": "c91a8d5b71a81d67632676a0a49aac1376e80be3d09e68aaed27751ce998f44d",
       "source_urls": [
         "https://x.com/shuminchuuu/status/2136085551791120561",
         "https://x.com/shuminchuuu/status/2136088178914205882",
@@ -1602,7 +1602,7 @@
       "note_url": null,
       "images": [
         {
-          "file": "ef0e9cfa19d87d01.webp",
+          "file": "ef0e9cfa19d87d01c4bc.webp",
           "bytes": 36578,
           "source_bytes": 36578,
           "width": 800,
