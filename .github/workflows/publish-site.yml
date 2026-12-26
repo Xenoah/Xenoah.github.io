@@ -15,7 +15,7 @@ jobs:
   checks:
     uses: ./.github/workflows/blog-checks.yml
     with:
-      sync_note: true
+      sync_note: false
   deploy:
     needs: checks
     runs-on: ubuntu-latest
