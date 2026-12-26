@@ -1609,6 +1609,40 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-26",
+      "title": "【X日記】2026-12-26 雪の日のジャンク観察と圧着工具 ― 平気で5まん10まんするんよねぇ",
+      "article_digest": "a80d89ebc8b6fad65bdd48d7748e788dbe08f53b0708b3e40cade2773e05ee1d",
+      "path": "blog/articles/2026-12-26-diary",
+      "permalink": "/blog/2026/12/26/diary/",
+      "content_sha256": "493932c69bcd9e5a2fc1db078fec0270ec019bf66d641b0e1abc23f3653b89b2",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2136671270628659685",
+        "https://x.com/shuminchuuu/status/2136721052923470255",
+        "https://x.com/shuminchuuu/status/2136675590757593431",
+        "https://x.com/shuminchuuu/status/2136727882508714463",
+        "https://x.com/shuminchuuu/status/2136678551583871324",
+        "https://x.com/shuminchuuu/status/2136434043642429568",
+        "https://x.com/shuminchuuu/status/2136464654843167005",
+        "https://x.com/shuminchuuu/status/2136474682513825992",
+        "https://x.com/shuminchuuu/status/2136471304098263536",
+        "https://x.com/shuminchuuu/status/2136704869725876342",
+        "https://x.com/shuminchuuu/status/2136692322419015725",
+        "https://x.com/shuminchuuu/status/2136691347973104116",
+        "https://x.com/shuminchuuu/status/2136679364188082551",
+        "https://x.com/shuminchuuu/status/2136776766274584862"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "0ac0f7172dc259b87845.webp",
+          "bytes": 32324,
+          "source_bytes": 33260,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
