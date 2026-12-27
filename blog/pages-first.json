@@ -1643,6 +1643,39 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-27",
+      "title": "【X日記】2026-12-27 AIに作らせる一日と、袋の中の保存技術 ― 命令セット指定よくわかってないマン",
+      "article_digest": "822148ede2c19c6d58b3f25c88e18e512413c2d122ce0d413ae8acf9eb72a95d",
+      "path": "blog/articles/2026-12-27-diary",
+      "permalink": "/blog/2026/12/27/diary/",
+      "content_sha256": "e29501e6bc98f7d4fbb06af257c03f21b1ee82daa0a7c8d273830d60be2be08f",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2136787502543626412",
+        "https://x.com/shuminchuuu/status/2136789560852107316",
+        "https://x.com/shuminchuuu/status/2136795547025756232",
+        "https://x.com/shuminchuuu/status/2136842191750549698",
+        "https://x.com/shuminchuuu/status/2136988252045541781",
+        "https://x.com/shuminchuuu/status/2136991737721893027",
+        "https://x.com/shuminchuuu/status/2137090903240233078",
+        "https://x.com/shuminchuuu/status/2136976108545544449",
+        "https://x.com/shuminchuuu/status/2137123103213797550",
+        "https://x.com/shuminchuuu/status/2136836195774771461",
+        "https://x.com/shuminchuuu/status/2136824511714804083",
+        "https://x.com/shuminchuuu/status/2137086913207316915",
+        "https://x.com/shuminchuuu/status/2137134937350500604"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "ff3534243a6785d2e739.webp",
+          "bytes": 34642,
+          "source_bytes": 35606,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
