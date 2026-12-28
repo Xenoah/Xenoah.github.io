@@ -1676,6 +1676,41 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-28",
+      "title": "【X日記】2026-12-28 空間スキャンの試行錯誤とISAS飯 ― 純酸素の中でカイロは燃えるんかな",
+      "article_digest": "fcf91a3ff6086080965ad2c138d5aaa615118db3c42e7e59d6ead83afbe2355b",
+      "path": "blog/articles/2026-12-28-diary",
+      "permalink": "/blog/2026/12/28/diary/",
+      "content_sha256": "42afeaa1cbcf0e687dd04b3855d5dac7f02a9e3d949c9e32464d3df15ed871fc",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2137182996541423823",
+        "https://x.com/shuminchuuu/status/2137183694653644930",
+        "https://x.com/shuminchuuu/status/2137403342309753101",
+        "https://x.com/shuminchuuu/status/2137196909328777360",
+        "https://x.com/shuminchuuu/status/2137399457855795560",
+        "https://x.com/shuminchuuu/status/2137404602513228205",
+        "https://x.com/shuminchuuu/status/2137404784327987676",
+        "https://x.com/shuminchuuu/status/2137406138908016761",
+        "https://x.com/shuminchuuu/status/2137414103383912504",
+        "https://x.com/shuminchuuu/status/2137461506119962749",
+        "https://x.com/shuminchuuu/status/2137356839553835136",
+        "https://x.com/shuminchuuu/status/2137339774532989289",
+        "https://x.com/shuminchuuu/status/2137364812518813981",
+        "https://x.com/shuminchuuu/status/2137357659888386275",
+        "https://x.com/shuminchuuu/status/2137443229473911292"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "edb01644d6f5a9185922.webp",
+          "bytes": 40190,
+          "source_bytes": 41520,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
