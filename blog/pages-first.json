@@ -1711,6 +1711,42 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-29",
+      "title": "【X日記】2026-12-29 論理回路教材とトークン節約の年末 ― もしかして:ヒューズをボルトで代用",
+      "article_digest": "d11d76cdca59c722e1e74e92ed417a89fad6d3596a343043063dc69246264098",
+      "path": "blog/articles/2026-12-29-diary",
+      "permalink": "/blog/2026/12/29/diary/",
+      "content_sha256": "db5ebb5060a36fb1249a2ad4bca3cb09f1194ecd31153b30f9492ffd0422a3cc",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2137509033808658707",
+        "https://x.com/shuminchuuu/status/2137513441946706420",
+        "https://x.com/shuminchuuu/status/2137564234250928143",
+        "https://x.com/shuminchuuu/status/2137704616766914931",
+        "https://x.com/shuminchuuu/status/2137714105557684410",
+        "https://x.com/shuminchuuu/status/2137716723168223653",
+        "https://x.com/shuminchuuu/status/2137724073757282732",
+        "https://x.com/shuminchuuu/status/2137733415294357649",
+        "https://x.com/shuminchuuu/status/2137743405275090976",
+        "https://x.com/shuminchuuu/status/2137749529885909050",
+        "https://x.com/shuminchuuu/status/2137757224038805631",
+        "https://x.com/shuminchuuu/status/2137761549087576505",
+        "https://x.com/shuminchuuu/status/2137784546464784386",
+        "https://x.com/shuminchuuu/status/2137792265590378922",
+        "https://x.com/shuminchuuu/status/2137813404211720486",
+        "https://x.com/shuminchuuu/status/2137837553831292969"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "772128625c43f2416b45.webp",
+          "bytes": 45108,
+          "source_bytes": 46272,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
