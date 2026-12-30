@@ -1747,6 +1747,42 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-30",
+      "title": "【X日記】2026-12-30 アバター改修と極薄フィルムの年末 ― 凹み白目に黒目を浮かばせる",
+      "article_digest": "d07ce28d3888169a807ac2713c2b314f11263c9ffc7f9f5baba8ff8074313af7",
+      "path": "blog/articles/2026-12-30-diary",
+      "permalink": "/blog/2026/12/30/diary/",
+      "content_sha256": "086fa24a5bc979c21824eb7d1e7a6e38c929060879ad4d61c18f7de0f27ff3ef",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2137925706566992034",
+        "https://x.com/shuminchuuu/status/2138193673972334726",
+        "https://x.com/shuminchuuu/status/2138075520067871215",
+        "https://x.com/shuminchuuu/status/2138088415858139373",
+        "https://x.com/shuminchuuu/status/2138089809952559252",
+        "https://x.com/shuminchuuu/status/2137927267628302733",
+        "https://x.com/shuminchuuu/status/2138099840802513259",
+        "https://x.com/shuminchuuu/status/2138112148438151234",
+        "https://x.com/shuminchuuu/status/2138161105696694461",
+        "https://x.com/shuminchuuu/status/2138173456017686772",
+        "https://x.com/shuminchuuu/status/2138180300471742581",
+        "https://x.com/shuminchuuu/status/2138184581706862881",
+        "https://x.com/shuminchuuu/status/2138225677564309686",
+        "https://x.com/shuminchuuu/status/2138189251078451658",
+        "https://x.com/shuminchuuu/status/2138202924652302500",
+        "https://x.com/shuminchuuu/status/2138217413560983641"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "65957fe9f1ef1d6ee9fc.webp",
+          "bytes": 49526,
+          "source_bytes": 50982,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
