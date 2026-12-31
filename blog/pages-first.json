@@ -1783,6 +1783,45 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2026-12-31",
+      "title": "【X日記】2026-12-31 大晦日の制作と来年の目標 ― リターンほぼ0で危機感",
+      "article_digest": "a92616e191fddf35def50b063f5753431da6f2701865cef7e69d4fb05a4c4dd1",
+      "path": "blog/articles/2026-12-31-diary",
+      "permalink": "/blog/2026/12/31/diary/",
+      "content_sha256": "187901260f6ef4efc60322bfdf880bc7b1ac38c7d750f12488739f988e8a40ed",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2138271056666468832",
+        "https://x.com/shuminchuuu/status/2138284516515180897",
+        "https://x.com/shuminchuuu/status/2138288921138397549",
+        "https://x.com/shuminchuuu/status/2138293908446822764",
+        "https://x.com/shuminchuuu/status/2138263930418119101",
+        "https://x.com/shuminchuuu/status/2138243642326454346",
+        "https://x.com/shuminchuuu/status/2138278138597855292",
+        "https://x.com/shuminchuuu/status/2138457030696554882",
+        "https://x.com/shuminchuuu/status/2138470556504924179",
+        "https://x.com/shuminchuuu/status/2138459001079882022",
+        "https://x.com/shuminchuuu/status/2138459404936904974",
+        "https://x.com/shuminchuuu/status/2138461791512670571",
+        "https://x.com/shuminchuuu/status/2138463552474325467",
+        "https://x.com/shuminchuuu/status/2138536556285817138",
+        "https://x.com/shuminchuuu/status/2138469281818165441",
+        "https://x.com/shuminchuuu/status/2138474524572307873",
+        "https://x.com/shuminchuuu/status/2138476312679571933",
+        "https://x.com/shuminchuuu/status/2138490287387504725",
+        "https://x.com/shuminchuuu/status/2138589715963977768"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "f5b824a39f3cdde97211.webp",
+          "bytes": 47234,
+          "source_bytes": 48984,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
