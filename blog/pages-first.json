@@ -1822,6 +1822,43 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2027-01-01",
+      "title": "【X日記】2027-01-01 元旦の半吉と旧ノートPCの10分 ― 一年の計、要素詰め込みすぎて収拾つかない",
+      "article_digest": "d3c42c816abb13b5da5780936edaa061ff90ce58a9852baa6ba9a67be040504f",
+      "path": "blog/articles/2027-01-01-diary",
+      "permalink": "/blog/2027/01/01/diary/",
+      "content_sha256": "2eb0d646d568cd9f0607e2393cbf7ffc2e48eb9a30ef1e3790ffeaf99cdadf19",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2138661847532290275",
+        "https://x.com/shuminchuuu/status/2138663243937919225",
+        "https://x.com/shuminchuuu/status/2138791808989839607",
+        "https://x.com/shuminchuuu/status/2138838650335216069",
+        "https://x.com/shuminchuuu/status/2138889351169786317",
+        "https://x.com/shuminchuuu/status/2138894257494868227",
+        "https://x.com/shuminchuuu/status/2138837087466185037",
+        "https://x.com/shuminchuuu/status/2138883811119100154",
+        "https://x.com/shuminchuuu/status/2138885510181667103",
+        "https://x.com/shuminchuuu/status/2138904126327246970",
+        "https://x.com/shuminchuuu/status/2138907445174968352",
+        "https://x.com/shuminchuuu/status/2138860317493047469",
+        "https://x.com/shuminchuuu/status/2138863430891454595",
+        "https://x.com/shuminchuuu/status/2138870423093928338",
+        "https://x.com/shuminchuuu/status/2138912982499578114",
+        "https://x.com/shuminchuuu/status/2138864449574555772",
+        "https://x.com/shuminchuuu/status/2138867626034286954"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "5ed31e14baa058cd93c0.webp",
+          "bytes": 35658,
+          "source_bytes": 36822,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
