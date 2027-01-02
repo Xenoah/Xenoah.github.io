@@ -1859,6 +1859,45 @@
           "height": 419
         }
       ]
+    },
+    {
+      "date_jst": "2027-01-02",
+      "title": "【X日記】2027-01-02 高尾山の大吉とアンテナの正体 ― SkyDive回しすぎてあと6日も持たない",
+      "article_digest": "f2e3cd31f6c8579fd938dd397b897fb178487a0613f41e7995804e2067ad229f",
+      "path": "blog/articles/2027-01-02-diary",
+      "permalink": "/blog/2027/01/02/diary/",
+      "content_sha256": "b8eb857b440dbc901aa73b5420098e951602a65cdd9f898ca99ab3bd60e9fb9d",
+      "source_urls": [
+        "https://x.com/shuminchuuu/status/2138978156916900303",
+        "https://x.com/shuminchuuu/status/2138978656055923061",
+        "https://x.com/shuminchuuu/status/2138980486383067633",
+        "https://x.com/shuminchuuu/status/2138987237840924981",
+        "https://x.com/shuminchuuu/status/2138993671123186156",
+        "https://x.com/shuminchuuu/status/2138995059412602882",
+        "https://x.com/shuminchuuu/status/2139007622728786325",
+        "https://x.com/shuminchuuu/status/2139014144234078345",
+        "https://x.com/shuminchuuu/status/2139126867055804475",
+        "https://x.com/shuminchuuu/status/2139138014408516047",
+        "https://x.com/shuminchuuu/status/2139151457400369638",
+        "https://x.com/shuminchuuu/status/2139176304964702335",
+        "https://x.com/shuminchuuu/status/2139176736403406965",
+        "https://x.com/shuminchuuu/status/2139176911641391536",
+        "https://x.com/shuminchuuu/status/2139219348099403971",
+        "https://x.com/shuminchuuu/status/2139274433072427266",
+        "https://x.com/shuminchuuu/status/2139275463436710327",
+        "https://x.com/shuminchuuu/status/2139283772520735056",
+        "https://x.com/shuminchuuu/status/2139310071578341674"
+      ],
+      "note_url": null,
+      "images": [
+        {
+          "file": "b7c467aec1177860f548.webp",
+          "bytes": 34082,
+          "source_bytes": 35342,
+          "width": 800,
+          "height": 419
+        }
+      ]
     }
   ]
 }
